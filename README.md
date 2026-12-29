@@ -2,9 +2,13 @@
 
 A complete relational database design for a gym management system, built end to end: requirements analysis, conceptual ERD, relational mapping, and a full SQL Server DDL implementation.
 
-## What the system covers
+## 1. The Problem
 
-The database manages the gym's daily operations:
+A gym needs one database to run its daily operations — members and memberships, employees and shifts, sales and inventory, equipment, lockers, competitions, and finance — instead of scattered records that do not connect to each other.
+
+## 2. Defining Everything
+
+### The Data / What the System Covers
 
 - **Customers** and their attendance
 - **Employees**, roles, shifts, and attendance
@@ -15,24 +19,40 @@ The database manages the gym's daily operations:
 - **Competitions** and customer participation
 - **Finance**: payments, expenses, salary changes, and payroll
 
-## Design process
+### Business Requirements
 
-1. **Requirements** - full software requirements specification (`docs/gym_srs.docx`)
-2. **Conceptual design** - ER diagram with entities, relationships, keys, cardinality and participation constraints
-3. **Logical design** - relational mapping of the ERD into tables with primary and foreign keys
-4. **Physical design** - T-SQL DDL script creating the database on SQL Server
+The full software requirements specification is in `docs/gym_srs.docx` — it defines what the database must cover before any design or code was written.
 
-## Diagrams
+### Tools & Technologies
 
-### Entity-Relationship Diagram
+- **SQL Server** — Database implementation
+- **T-SQL** — DDL: schemas, tables, constraints, and relationships
+- **draw.io** — ERD and relational mapping diagrams
+- **ERD / Relational Mapping** — Conceptual and logical database design
+
+## 3. The Solution
+
+### Step 1. Requirements
+
+Full software requirements specification (`docs/gym_srs.docx`).
+
+### Step 2. Conceptual Design
+
+ER diagram with entities, relationships, keys, cardinality, and participation constraints.
+
 ![ERD](images/erd.jpg)
 
-### Relational Mapping
+### Step 3. Logical Design
+
+Relational mapping of the ERD into tables with primary and foreign keys.
+
 ![Relational Mapping](images/mapping.jpg)
 
-## Database structure
+### Step 4. Physical Design
 
-32 tables organized into 9 schemas:
+T-SQL DDL script creating the database on SQL Server.
+
+**32 tables organised into 9 schemas:**
 
 | Schema | Tables |
 |---|---|
@@ -46,7 +66,13 @@ The database manages the gym's daily operations:
 | `Competition` | COMPETITIONS, CUSTOMER_COMPETITION |
 | `Finance` | PAYMENTS, EXPENSES |
 
-## Repository contents
+## 4. Key Results / Insights
+
+- A complete, documented database design — from requirements to a runnable DDL script
+- 32 tables across 9 schemas covering the gym's full operations
+- ERD and relational mapping that show exactly how the tables connect
+
+## 5. Repository Structure
 
 | Path | Description |
 |---|---|
@@ -56,7 +82,7 @@ The database manages the gym's daily operations:
 | `images/erd.jpg` | Exported ER diagram |
 | `images/mapping.jpg` | Exported relational mapping diagram |
 
-## How to run
+## 6. How to Run
 
 1. Create the database in SQL Server:
 
@@ -65,13 +91,14 @@ CREATE DATABASE GYM;
 GO
 ```
 
-2. Run `database/gym_ddl.sql`. It creates the schemas, all tables, primary keys, foreign keys, and check constraints.
+2. Run `database/gym_ddl.sql`. It creates the schemas, all tables, primary keys, foreign keys, and constraints.
 
-## Tools
-
-- **SQL Server / T-SQL** - DDL implementation
-- **draw.io** - ERD and relational mapping diagrams
+---
 
 ## Author
 
-**Mohamed Helal** - Data Analyst & Database Developer
+**Mohamed Helal** — Data Analyst, Cairo, Egypt
+
+- Portfolio: https://mohmaednasser.github.io/
+- LinkedIn: https://www.linkedin.com/in/mohamed-helal-data
+- Email: nasserhelal34@gmail.com
